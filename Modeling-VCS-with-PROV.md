@@ -1,6 +1,6 @@
 ### What is first
 
-* [[OPeNDAP Provenance]] - our initial motivation for exploring how to model VCS in PROV.
+* [OPeNDAP Provenance](https://github.com/tetherless-world/opendap/wiki/OPeNDAP-Provenance) - our initial motivation for exploring how to model VCS in PROV.
 * http://git2prov.org - some pretty cool prior work, applied to Git repositories.
     * [Some thoughts](https://github.com/timrdf/DataFAQs/wiki/FAqT-Services#git2prov) on trying to use git2prov's modeling, how it could be improved.
 

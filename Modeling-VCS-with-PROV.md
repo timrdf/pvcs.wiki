@@ -85,7 +85,7 @@ http://git2prov.org - some pretty cool prior work, applied to Git repositories.
 
 #### SVN
 
-* Description of the [[SVN Log XML]]
+* Description of the [SVN Log XML](https://github.com/tetherless-world/opendap/wiki/SVN-Log-XML)
 * https://github.com/tetherless-world/opendap/wiki/OPeNDAP-Provenance#analyzing-the-svn-repository
 
 #### Mercurial

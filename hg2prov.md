@@ -77,7 +77,7 @@ xml
 
 The local clone of https://dvcs.w3.org/hg/prov can be found from [hg paths default](http://stackoverflow.com/questions/17688274/mercurial-repository-url-equivalent-of-svn-info).
 
-`hg log` reports file `ontology/ProvenanceOntology.owl` in changeset/rev `6412` with node `600c6fd1fdb4291ed8a156cf0be05581780ce966`, whose web page is at https://dvcs.w3.org/hg/prov/file/600c6fd1fdb4/ontology/ProvenanceOntology.owl ([first 12 characters](http://stackoverflow.com/questions/8928224/trying-to-retrieve-first-5-characters-from-string-in-bash-error)).
+`hg log` reports file `ontology/ProvenanceOntology.owl` in changeset/rev `6412` with node `600c6fd1fdb4291ed8a156cf0be05581780ce966`, whose web page is at https://dvcs.w3.org/hg/prov/file/600c6fd1fdb4/ontology/ProvenanceOntology.owl ([first 12 characters](http://stackoverflow.com/questions/8928224/trying-to-retrieve-first-5-characters-from-string-in-bash-error): `600c6fd1fdb4`).
 
 ```
 <https://dvcs.w3.org/hg/prov/file/600c6fd1fdb4/ontology/ProvenanceOntology.owl>

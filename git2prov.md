@@ -23,9 +23,14 @@ Find characteristics of a given file [git2provConverter.js#107](https://github.c
   var commitHash = options['shortHashes']?"%h":"%H";
   var parentHash = options['shortHashes']?"%p":"%P";
   ...
-  // Next, do a git log for each file to find out about all commits, authors, the commit parents, and the modification type
-  // This will output the following: Commit hash, Parent hash(es), Author name, Author date, Committer name, Committer date, Subject, name-status
-  // This translates to: activity (commit), derivations, agent (author), starttime, agent (committer), endtime, prov:label (Commit message)
+  // Next, do a git log for each file to find out about all commits, authors, 
+  // the commit parents, and the modification type
+
+  // This will output the following: Commit hash, Parent hash(es), Author name, 
+  // Author date, Committer name, Committer date, Subject, name-status
+
+  // This translates to: activity (commit), derivations, agent (author), 
+  // starttime, agent (committer), endtime, prov:label (Commit message)
   ...currentEntity+','+commitHash+','+parentHash+',%an,%ad,%cn,%cd,%s...
 ```
 

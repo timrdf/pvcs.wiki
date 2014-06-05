@@ -2,6 +2,15 @@
 * [[svn2prov]]
 * [[hg2prov]]
 
+
+### Related Work
+
+http://git2prov.org - some pretty cool prior work, applied to Git repositories.
+
+* [Some thoughts](https://github.com/timrdf/DataFAQs/wiki/FAqT-Services#git2prov) on trying to use git2prov's modeling, how it could be improved.
+
+
+
 ### Implementation
 
 #### git2provConverter.js

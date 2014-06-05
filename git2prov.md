@@ -67,3 +67,7 @@ I wrote [some early thoughts](https://github.com/timrdf/DataFAQs/wiki/FAqT-Servi
 I'm re-implementing git2provConverter.js
 
 [remove blank lines](http://stackoverflow.com/questions/16414410/delete-empty-lines-using-sed), then [combine two lines](http://stackoverflow.com/a/22277191/3711062).
+
+##### Examples
+
+GitHub offers its repositories as Git and SVN, so we can compare the same series of revisions as appear via git2provConverter.js, git2prov, and [[svn2prov]].

@@ -80,17 +80,7 @@ We want to minimize the number of concepts that we introduce, to avoid a clutter
 
 ### Version Control Systems
 
-#### Git
+* [[git2prov]]
+* [[svn2prov]]
+* [[hg2prov]]
 
-http://git2prov.org - some pretty cool prior work, applied to Git repositories.
-
-* [Some thoughts](https://github.com/timrdf/DataFAQs/wiki/FAqT-Services#git2prov) on trying to use git2prov's modeling, how it could be improved.
-
-#### SVN
-
-* Description of the [SVN Log XML](https://github.com/tetherless-world/opendap/wiki/SVN-Log-XML)
-* https://github.com/tetherless-world/opendap/wiki/OPeNDAP-Provenance#analyzing-the-svn-repository
-
-#### Mercurial
-
-We could analyze https://dvcs.w3.org/hg/prov :-)

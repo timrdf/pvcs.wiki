@@ -20,3 +20,7 @@ Options:
 * `hg log [OPTION]... [FILE]` Print the revision history of the specified files or the entire project.
     * `--verbose` the list of changed files and full commit message are shown.
 * `hg help templates` Mercurial allows you to customize output of commands through templates. You can either pass in a template from the command line, via the `--template` option, or select an existing template-style (`--style`).
+
+### Examples
+
+We could analyze https://dvcs.w3.org/hg/prov :-)

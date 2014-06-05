@@ -82,3 +82,5 @@ xml
    prov:specializationOf <https://dvcs.w3.org/hg/prov/file/tip/ontology/ProvenanceOntology.owl>;
 .
 ```
+
+[getting the repository URL](http://stackoverflow.com/questions/17688274/mercurial-repository-url-equivalent-of-svn-info)

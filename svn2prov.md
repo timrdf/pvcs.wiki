@@ -4,7 +4,7 @@
 
 ### Implementation
 
-As of June 2014, [svn2prov.xsl](https://github.com/timrdf/prizms/blob/master/src/xsl/svn2prov.xsl) replaces [the one](https://github.com/tetherless-world/opendap/blob/master/data/source/opendap-org/opendap/src/grddl.xsl) created for [opendap += PROV Pingback project](https://github.com/tetherless-world/opendap/wiki/OPeNDAP-Provenance#analyzing-the-svn-repository) circa Jan 2014, which was created to turning https://scm.opendap.org/svn/ 's XML dump into PROV-O.
+As of June 2014, [svn2prov.xsl](https://github.com/timrdf/prizms/blob/master/src/xsl/svn2prov.xsl) replaces [the one](https://github.com/tetherless-world/opendap/blob/master/data/source/opendap-org/opendap/src/grddl.xsl) created for the [opendap += PROV Pingback project](https://github.com/tetherless-world/opendap/wiki/OPeNDAP-Provenance#analyzing-the-svn-repository) circa Jan 2014, which was created to turning https://scm.opendap.org/svn/ 's XML dump into PROV-O.
 
 * Description of the [SVN Log XML](https://github.com/tetherless-world/opendap/wiki/SVN-Log-XML) that the XSL has to wrangle.
 

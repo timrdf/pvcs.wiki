@@ -58,7 +58,7 @@ A	data/source/opendap-org/opendap/src/grddl.xsl
 
 The constant `,&` in the format string is used to [merge the two lines](https://github.com/mmlab/Git2PROV/blob/master/lib/git2provConverter.js#L112).
 
-`[--] <path>...` Show only commits that are enough to explain how the files that match the specified paths came to be. See "History Simplification" below for details and other simplification modes. Paths may need to be prefixed with "-- " to separate them from options or the revision range, when confusion arises.
+`[--] <path>...` Show only commits that are enough to explain how the files that match the specified paths came to be. See "History Simplification" below for details and other simplification modes. Paths may need to be prefixed with `--` to separate them from options or the revision range, when confusion arises.
 
 #### git2prov.sh
 

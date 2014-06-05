@@ -31,7 +31,8 @@ Find characteristics of a given file [git2provConverter.js#107](https://github.c
 
   // This translates to: activity (commit), derivations, agent (author), 
   // starttime, agent (committer), endtime, prov:label (Commit message)
-  git --no-pager log --date=iso --name-status --pretty=format:"'+...currentEntity+','+commitHash+','+parentHash+',%an,%ad,%cn,%cd,%s...
+  git --no-pager log --date=iso --name-status --pretty=format: \
+    ...currentEntity+','+commitHash+','+parentHash+',%an,%ad,%cn,%cd,%s...
 ```
 
 ## Rework

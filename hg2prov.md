@@ -15,3 +15,5 @@ Options:
     * ` -v` print file permissions, symlink and executable bits
 * `hg locate [OPTION]... [PATTERN]...` Print files under Mercurial control in the working directory whose names match the given patterns.
     * `--rev` search the repository as it is in REV
+* `hg log [OPTION]... [FILE]` Print the revision history of the specified files or the entire project.
+* `hg help templates` Mercurial allows you to customize output of commands through templates. You can either pass in a template from the command line, via the `--template` option, or select an existing template-style (`--style`).

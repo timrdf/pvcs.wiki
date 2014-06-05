@@ -1,6 +1,6 @@
 * [[git2prov]]
 * [[svn2prov]]
-* hg2prov
+* **hg2prov**
 
 https://github.com/timrdf/pvcs/issues/1
 
@@ -82,6 +82,7 @@ The local clone of https://dvcs.w3.org/hg/prov can be found from [hg paths defau
 ```
 <https://dvcs.w3.org/hg/prov/file/600c6fd1fdb4/ontology/ProvenanceOntology.owl>
    prov:specializationOf <https://dvcs.w3.org/hg/prov/file/tip/ontology/ProvenanceOntology.owl>;
+   prv:serializedBy      <https://dvcs.w3.org/hg/prov/raw-file/600c6fd1fdb4/ontology/ProvenanceOntology.owl>
 .
 ```
 

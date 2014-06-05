@@ -23,6 +23,8 @@ Options:
 
 ### File characteristics
 
+#### suiting git2prov
+
 To suit the original [[git2prov]] implementation, which has characteristics:
 
 ```

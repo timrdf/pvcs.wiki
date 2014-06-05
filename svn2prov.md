@@ -2,4 +2,4 @@
 * svn2prov
 * [[hg2prov]]
 
-https://github.com/tetherless-world/opendap/wiki/OPeNDAP-Provenance#analyzing-the-svn-repository
+[opendap](https://github.com/tetherless-world/opendap/wiki/OPeNDAP-Provenance#analyzing-the-svn-repository) walks through how to convert SVN's XML dump of https://scm.opendap.org/svn/ into PROV-O using 

@@ -6,14 +6,7 @@
 
 #### git2provConverter.js
 
-This section outlines the key aspects of how MMLab implemented git2prov.
-
-* [Some thoughts](https://github.com/timrdf/DataFAQs/wiki/FAqT-Services#git2prov) on trying to use git2prov's modeling, how it could be improved.
-
-http://git2prov.org (project is [on GitHub](https://github.com/mmlab/Git2PROV))
-
-[git2provConverter.js](https://github.com/mmlab/Git2PROV/blob/master/lib/git2provConverter.js) uses [PROV-JSON](http://www.w3.org/Submission/prov-json/) as its native representation.
-
+This section outlines the key aspects of how MMLab implemented git2prov, which they host at http://git2prov.org and is available on [on GitHub](https://github.com/mmlab/Git2PROV). [git2provConverter.js](https://github.com/mmlab/Git2PROV/blob/master/lib/git2provConverter.js) uses [PROV-JSON](http://www.w3.org/Submission/prov-json/) as its native representation. I wrote [some early thoughts](https://github.com/timrdf/DataFAQs/wiki/FAqT-Services#git2prov) on trying to use git2prov's modeling, how it could be improved.
 
 The following git command finds all files in the repository (done at [git2provConverter.js#75](https://github.com/mmlab/Git2PROV/blob/master/lib/git2provConverter.js#L75)):
 

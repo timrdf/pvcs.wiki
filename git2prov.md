@@ -6,7 +6,7 @@
 
 #### git2provConverter.js
 
-This section outlines the key aspects of how MMLab implemented git2prov, which they host at http://git2prov.org and is available on [on GitHub](https://github.com/mmlab/Git2PROV). [git2provConverter.js](https://github.com/mmlab/Git2PROV/blob/master/lib/git2provConverter.js) uses [PROV-JSON](http://www.w3.org/Submission/prov-json/) as its native representation. I wrote [some early thoughts](https://github.com/timrdf/DataFAQs/wiki/FAqT-Services#git2prov) on trying to use git2prov's modeling, how it could be improved.
+This section outlines the key aspects of how MMLab implemented git2prov, which they host at http://git2prov.org and is available on [on GitHub](https://github.com/mmlab/Git2PROV). [git2provConverter.js](https://github.com/mmlab/Git2PROV/blob/master/lib/git2provConverter.js) uses [PROV-JSON](http://www.w3.org/Submission/prov-json/) as its native representation.
 
 The following git command finds all files in the repository (done at [git2provConverter.js#75](https://github.com/mmlab/Git2PROV/blob/master/lib/git2provConverter.js#L75)):
 
@@ -61,6 +61,8 @@ The constant `,&` in the format string is used to [merge the two lines](https://
 `[--] <path>...` Show only commits that are enough to explain how the files that match the specified paths came to be. See "History Simplification" below for details and other simplification modes. Paths may need to be prefixed with "-- " to separate them from options or the revision range, when confusion arises.
 
 #### git2prov.sh
+
+I wrote [some early thoughts](https://github.com/timrdf/DataFAQs/wiki/FAqT-Services#git2prov) on trying to use git2prov's modeling, how it could be improved.
 
 I'm re-implementing git2provConverter.js
 

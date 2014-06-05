@@ -6,6 +6,8 @@
 
 #### git2provConverter.js
 
+This section outlines the key aspects of how MMLab implemented git2prov.
+
 http://git2prov.org (project is [on GitHub](https://github.com/mmlab/Git2PROV))
 
 [git2provConverter.js](https://github.com/mmlab/Git2PROV/blob/master/lib/git2provConverter.js) uses [PROV-JSON](http://www.w3.org/Submission/prov-json/) as its native representation.

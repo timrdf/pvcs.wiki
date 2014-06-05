@@ -1,5 +1,5 @@
 * [[Modeling VCS with PROV]]
-* [[Implementations]]
+* Implementations
     * [[git2prov]]
     * [[svn2prov]]
     * [[hg2prov]]

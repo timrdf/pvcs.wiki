@@ -35,5 +35,29 @@ Find characteristics of a given file [git2provConverter.js#107](https://github.c
     ...currentEntity+','+commitHash+','+parentHash+',%an,%ad,%cn,%cd,%s...
 ```
 
+e.g. for the XSL file that converts SVN to PROV-O ([grddl.xsl](https://github.com/tetherless-world/opendap/blob/master/data/source/opendap-org/opendap/src/grddl.xsl)), the `git log` command above returns:
+
+```
+bash-3.2$  git --no-pager log --date=iso --name-status --pretty=format:"data/source/opendap-org/opendap/src/grddl.xsl,%H,%P,%an,%ad,%cn,%cd,%s,&" -- data/source/opendap-org/open
+dap/src/grddl.xsl
+data/source/opendap-org/opendap/src/grddl.xsl,645757911635cbaeda7f6e20b9fcd93a9f98fc7a,1866273933e699a1fe084c9c0626738b661ffdf9,Tim L,2014-01-08 14:45:05 -0500,Tim L,2014-01-08 14:45:05 -0500,reworked SVN XML Log -> PROV-O to include prv, nfo vocabs.,&
+M	data/source/opendap-org/opendap/src/grddl.xsl
+
+data/source/opendap-org/opendap/src/grddl.xsl,0e68bfccc6ff3311b20105dc3cfad34632bf18f8,b1bd90bbe1886d106eced6883e924596f23b11c7,Tim L,2014-01-07 14:36:33 -0500,Tim L,2014-01-07 14:36:33 -0500,character escaping in svn log grddl,&
+M	data/source/opendap-org/opendap/src/grddl.xsl
+
+data/source/opendap-org/opendap/src/grddl.xsl,850a3ab2783610aec0eb22d51abe4b98bd450f5b,65dcaeee85e2cd4da0df4bfebaa4796261219252,Tim L,2013-12-28 14:19:28 -0500,Tim L,2013-12-28 14:19:28 -0500,added wasDerivedFrom with @copyfrom attributes,&
+M	data/source/opendap-org/opendap/src/grddl.xsl
+
+data/source/opendap-org/opendap/src/grddl.xsl,65dcaeee85e2cd4da0df4bfebaa4796261219252,0467e2acfb7c915ef2555ab2aad212478d07ce9b,Tim L,2013-12-28 13:55:02 -0500,Tim L,2013-12-28 13:55:02 -0500,opendap svn xml log produces valid ttl,&
+M	data/source/opendap-org/opendap/src/grddl.xsl
+
+data/source/opendap-org/opendap/src/grddl.xsl,b80a27317c08be2f8f9407e6c555849a04b615ab,8f55b7d5d36bf6c3a36a0c3f681cbcf19b8d1a04,Tim L,2013-12-27 15:12:55 -0500,Tim L,2013-12-27 15:12:55 -0500,situating opendap svn conversion into SDV,&
+M	data/source/opendap-org/opendap/src/grddl.xsl
+
+data/source/opendap-org/opendap/src/grddl.xsl,203ac7ad04e04c2c045f4ff77f1ba8f8ff6571be,fa857627cb173e16c31f99804e128164cc8b8f02,Tim L,2013-12-23 00:00:42 -0500,Tim L,2013-12-23 00:00:42 -0500,stub for transforming SVN Log XML into PROV,&
+A	data/source/opendap-org/opendap/src/grddl.xsl
+```
+
 ## Rework
 

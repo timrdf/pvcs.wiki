@@ -21,6 +21,25 @@ Options:
     * `--verbose` the list of changed files and full commit message are shown.
 * `hg help templates` Mercurial allows you to [customize output of commands](http://hgbook.red-bean.com/read/customizing-the-output-of-mercurial.html) through templates. You can either pass in a template from the command line, via the `--template` option, or select an existing template-style (`--style`).
 
+### File characteristics
+
+To suit the original [[git2prov]] implementation, which has characteristics:
+
+```
+   # commit hash
+   # | parent hash
+   # | |
+   # | |   author name
+   # | |   |   author date
+   # | |   |---|
+   # | |   |   |   committer name
+   # | |   |---|   |   committer date
+   # | |   |   |   |---|
+   # | |   |---|   |   |   subject (i.e. commit msg)
+   # | |   |---|   |---|   |
+    "%H,%P,%an,%ad,%cn,%cd,\"%s\"," -- "$file"
+```
+
 ### Examples
 
 We could analyze https://dvcs.w3.org/hg/prov :-)

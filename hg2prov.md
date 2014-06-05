@@ -40,6 +40,13 @@ To suit the original [[git2prov]] implementation, which has characteristics:
     "%H,%P,%an,%ad,%cn,%cd,\"%s\"," -- "$file"
 ```
 
+The "keywords" in mercurial (`hg help templates`) that align:
+
+```
+    node          String. The changeset identification hash, as a 40
+                  hexadecimal digit string.
+```
+
 ### Examples
 
 We could analyze https://dvcs.w3.org/hg/prov :-)

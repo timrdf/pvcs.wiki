@@ -13,3 +13,5 @@ Options:
     * `--all`  list files from all revisions
     * `--debug` print file revision hashes
     * ` -v` print file permissions, symlink and executable bits
+* `hg locate [OPTION]... [PATTERN]...` Print files under Mercurial control in the working directory whose names match the given patterns.
+    * `--rev` search the repository as it is in REV

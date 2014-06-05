@@ -70,7 +70,7 @@ We want to minimize the number of concepts that we introduce, to avoid a clutter
 
 * The latest (more abstract) file is Mutable, while each revision is prv:Immutable.
 
-* The original git2prov seems to distinguish whether the file was A(dded) vs. M(odified).
+* The original git2prov [distinguishes between](https://github.com/mmlab/Git2PROV/blob/master/lib/git2provConverter.js#L139) the file was A(dded) vs. M(odified) vs. D(eleted).
 
 ### Concerns
 

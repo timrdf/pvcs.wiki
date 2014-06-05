@@ -19,7 +19,7 @@ The following git command finds all files in the repository (done at [git2provCo
 git --no-pager log --pretty=format: --name-only --diff-filter=A
 ```
 
-The following git command finds characteristics of a given file (done at [git2provConverter.js#107](https://github.com/mmlab/Git2PROV/blob/master/lib/git2provConverter.js#L107)):
+The following git command uses [pretty format strings](https://www.kernel.org/pub/software/scm/git/docs/git-log.html#_pretty_formats) to get file info (done at [git2provConverter.js#107](https://github.com/mmlab/Git2PROV/blob/master/lib/git2provConverter.js#L107)):
 
 ```
   var commitHash = options['shortHashes']?"%h":"%H";

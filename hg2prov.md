@@ -51,4 +51,4 @@ The "keywords" in mercurial (`hg help templates`) that align:
 
 ### Examples
 
-We could analyze https://dvcs.w3.org/hg/prov :-)
+https://dvcs.w3.org/hg/prov/file/600c6fd1fdb4/ontology/ProvenanceOntology.owl is the last version of PROV-O in https://dvcs.w3.org/hg/prov.

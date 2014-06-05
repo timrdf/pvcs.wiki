@@ -59,5 +59,7 @@ data/source/opendap-org/opendap/src/grddl.xsl,203ac7ad04e04c2c045f4ff77f1ba8f8ff
 A	data/source/opendap-org/opendap/src/grddl.xsl
 ```
 
-## Rework
+#### git2prov.sh
+
+I'm re-implementing git2provConverter.js
 

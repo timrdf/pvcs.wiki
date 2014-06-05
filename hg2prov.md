@@ -8,7 +8,7 @@ https://github.com/timrdf/pvcs/issues/1
 
 Related:
 * http://stackoverflow.com/questions/3000095/how-to-list-all-files-in-a-repository-in-mercurial-hg
-* http://stackoverflow.com/questions/7791903/how-can-i-list-a-series-of-revisions-using-hg-log suggests:
+* http://stackoverflow.com/questions/7791903/how-can-i-list-a-series-of-revisions-using-hg-log
 
 Options:
 * `hg manifest [-r REV]` Print  a  list  of  version controlled files for the given revision.

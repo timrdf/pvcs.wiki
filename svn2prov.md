@@ -18,7 +18,7 @@ The [opendap += PROV Pingback project](https://github.com/tetherless-world/opend
 
 ```
 saxon.sh svn2prov.xsl xml ttl -v \
-   cr-base-uri=http://provenanceweb.org cr-source-id=github-com-timrdf \
-   cr-dataset-id=prizms cr-version-id=svn \
+   cr-base-uri=http://provenanceweb.org \
+   cr-source-id=github-com-timrdf cr-dataset-id=prizms cr-version-id=svn \
    -in svn.xml > svn.xml.ttl
 ```

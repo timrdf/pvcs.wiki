@@ -51,4 +51,34 @@ The "keywords" in mercurial (`hg help templates`) that align:
 
 ### Examples
 
-https://dvcs.w3.org/hg/prov/file/600c6fd1fdb4/ontology/ProvenanceOntology.owl is the last version of PROV-O in https://dvcs.w3.org/hg/prov.
+https://dvcs.w3.org/hg/prov is the mercurial repository that the PROV-WG used to manage its Recommendation and Note documents.
+
+```
+$ hg clone https://dvcs.w3.org/hg/prov && cd prov && ls
+bestpractices
+dc-note
+diagrams
+dictionary
+examples
+links
+model
+namespace
+ontology
+overview
+paq
+presentations
+primer
+provenance
+reports
+semantics
+testcases
+xml
+```
+
+`hg log` reports file `ontology/ProvenanceOntology.owl` in changeset/rev `6412` with node `600c6fd1fdb4291ed8a156cf0be05581780ce966`, whose web page is at https://dvcs.w3.org/hg/prov/file/600c6fd1fdb4/ontology/ProvenanceOntology.owl ([first 12 characters](http://stackoverflow.com/questions/8928224/trying-to-retrieve-first-5-characters-from-string-in-bash-error)).
+
+```
+<https://dvcs.w3.org/hg/prov/file/600c6fd1fdb4/ontology/ProvenanceOntology.owl>
+   prov:specializationOf <https://dvcs.w3.org/hg/prov/file/tip/ontology/ProvenanceOntology.owl>;
+.
+```

@@ -11,10 +11,10 @@ The [opendap += PROV Pingback project](https://github.com/tetherless-world/opend
 
 #### Examples 
 
-##### OPeNDAP
+##### OPeNDAP SVN Repository
 
 
-##### Prizms
+##### Prizms GitHub Repository via SVN
 
 ```
 saxon.sh svn2prov.xsl xml ttl -v \

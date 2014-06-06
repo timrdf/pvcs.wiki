@@ -117,11 +117,12 @@ where {
                ?abstractNG;
      prov:generated ?snapshotNG
   .
+  ?abstractNG a sd:NamedGraph; sd:name ?hg_file .
+  ?snapshotNG a sd:NamedGraph; prov:specializationOf ?abstract .
+
   graph ?hg_file { 
      prov:invalidatedAtTime a owl:DatatypeProperty
   }
-  ?abstractNG a sd:NamedGraph; sd:name ?hg_file .
-  ?snapshotNG a sd:NamedGraph; prov:specializationOf ?abstract .
 }   
 ```
 

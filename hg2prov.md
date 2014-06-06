@@ -157,7 +157,7 @@ where {
 
 ##### Step 3) Query!
 
-Finally, after all of the dumps are loaded into http://provenanceweb.org/sparql, we can query across the PROV-O recorded by both hg2prov and pvload to find all versions of [ProvenanceOntology.owl](<https://dvcs.w3.org/hg/prov/file/tip/ontology/ProvenanceOntology.owl) that define prov:invalidatedAtTime, sorted by the mercurial commit date. We can do this by literally combining the where clauses of the previous two queries (since we used `?hg_file` in both).
+Finally, after all of the dumps are loaded into http://provenanceweb.org/sparql, we can query across the PROV-O recorded by both hg2prov and pvload to find all versions of [ProvenanceOntology.owl](<https://dvcs.w3.org/hg/prov/file/tip/ontology/ProvenanceOntology.owl) that define prov:invalidatedAtTime, sorted by the mercurial commit date. We can do this by literally combining the `where` clauses of the previous two queries (since we used `?hg_file` in both).
 
 ```
 prefix owl:  <http://www.w3.org/2002/07/owl#>

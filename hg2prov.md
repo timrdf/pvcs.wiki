@@ -49,6 +49,8 @@ The "keywords" in mercurial (`hg help templates`) that align:
 
 ### Examples
 
+#### Bootstrapping the model
+
 https://dvcs.w3.org/hg/prov is the mercurial repository that the PROV-WG used to manage its Recommendation and Note documents.
 
 ```
@@ -84,6 +86,10 @@ The local clone of https://dvcs.w3.org/hg/prov can be found from [hg paths defau
 .
 ```
 
+For the full modeling, see [hg2prov.sh](https://github.com/timrdf/pvcs/blob/master/bin/hg2prov.sh#L82).
+
+
+#### When did prov:invalidatedAtTime arrive in PROV-WG's ProvenanceOntology.owl?
 
 Find all dumps to load into named graphs:
 ```

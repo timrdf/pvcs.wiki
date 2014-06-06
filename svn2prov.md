@@ -18,6 +18,7 @@ For example, `svn=https://scm.opendap.org/svn` for [what we did for OPeNDAP](htt
 
 ##### OPeNDAP SVN Repository
 
+See [opendap += PROV Pingback project](https://github.com/tetherless-world/opendap/wiki/OPeNDAP-Provenance#analyzing-the-svn-repository) for a walk through.
 
 ##### Prizms GitHub Repository via SVN
 

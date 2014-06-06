@@ -199,6 +199,53 @@ where {
 order by ?time
 ```
 
+##### 4) Query!, with Longer timeline
+
+If we make the portion about prov:invalidatedAtTime being defined `optional`, we can see how many commits the ontology went through before the property was defined.
+
+```
+prefix owl:  <http://www.w3.org/2002/07/owl#>
+prefix nfo:  <http://www.semanticdesktop.org/ontologies/nfo/#>
+prefix prov: <http://www.w3.org/ns/prov#>
+prefix prv:  <http://purl.org/net/provenance/ns#>
+prefix nif:  <http://persistence.uni-leipzig.org/nlp2rdf/ontologies/nif-core#>
+prefix cogs: <http://vocab.deri.ie/cogs#>
+
+select distinct ?time ?hg_file ?defined
+where {
+  graph <http://example.org/TEMP/provenanceweb.org/source/w3-org-2011-prov/dataset/mercurial-repository> {
+    ?commit a prov:Activity;
+      prov:endedAtTime ?time;
+      prov:generated ?revision
+    .
+    ?revision
+      a prv:Immutable, nif:String, prov:Entity;
+      prv:serializedBy ?hg_file;
+      prov:specializationOf [
+        a nfo:FileDataObject, prov:Entity;
+        prov:alternateOf <https://dvcs.w3.org/hg/prov/file/tip/ontology/ProvenanceOntology.owl>;
+      ]
+    .
+  }
+  [] a cogs:Loading, prov:Activity;
+     prov:used ?hg_file,
+               [ a nfo:FileDataObject; prov:wasQuotedFrom ?hg_file ],
+               ?abstractNG;
+     prov:generated ?snapshotNG
+  .
+  ?abstractNG a sd:NamedGraph; sd:name ?hg_file .
+  ?snapshotNG a sd:NamedGraph; prov:specializationOf ?abstract .
+
+  optional {
+    graph ?hg_file { 
+      prov:invalidatedAtTime a owl:DatatypeProperty; a ?defined .
+      filter(?defined = owl:DatatypeProperty)
+    }
+  }
+}
+order by ?time
+```
+
 ### What is next
 
 * [[git2prov]]

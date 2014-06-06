@@ -74,6 +74,12 @@ To see the breakdown of the log columns, see [git2prov.sh#L59](https://github.co
 
 GitHub offers its repositories as Git and SVN, so we can compare the same series of revisions as appear via git2provConverter.js, git2prov, and [[svn2prov]].
 
+#### Future work
+
+* Include the md5 of the files?
+    * [mloberg](https://gist.github.com/mloberg/3750653) shows how to search for a file based on MD5.
+    * Prizms nodes use a convention for files by hash. It is *something* like `http://localhost/id/file/99495fd61d17ba400b2eb0dd1054cadc`
+
 ### What is next
 
 * **git2prov**

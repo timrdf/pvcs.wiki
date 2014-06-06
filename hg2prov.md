@@ -95,6 +95,20 @@ where {
      prv:serializedBy ?dump;
      prov:specializationOf <http://provenanceweb.org/source/w3-org-2011-prov/dataset/mercurial-repository/ontology/ProvenanceOntology.owl>;
   .
+<http://provenanceweb.org/source/w3-org-2011-prov/dataset/mercurial-repository/revision/6355/ontology/ProvenanceOntology.owl>;
+   a prv:Immutable, nif:String, prov:Entity;
+   prv:serializedBy      <https://dvcs.w3.org/hg/prov/raw-file/3a2127f3da8b/ontology/ProvenanceOntology.owl>;
+   prov:specializationOf <http://provenanceweb.org/source/w3-org-2011-prov/dataset/mercurial-repository/ontology/ProvenanceOntology.owl>;
+   #prov:value __contents of the file__
+   #pvcs:hasHash [ nfo:hashAlgorithm, nfo:hashValue ];
+.
+<http://provenanceweb.org/source/w3-org-2011-prov/dataset/mercurial-repository/ontology/ProvenanceOntology.owl>;
+   a nfo:FileDataObject, prov:Entity;
+   rdfs:label   "ontology/ProvenanceOntology.owl";
+   nfo:fileName "ontology/ProvenanceOntology.owl";
+   prov:alternateOf      <https://dvcs.w3.org/hg/prov/file/3a2127f3da8b/ontology/ProvenanceOntology.owl>
+   prov:specializationOf <https://dvcs.w3.org/hg/prov/file/tip/ontology/ProvenanceOntology.owl>;
+.
 }
 ```
 

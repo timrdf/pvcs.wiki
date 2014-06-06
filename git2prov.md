@@ -74,7 +74,7 @@ To see the breakdown of the log columns, see [git2prov.sh#L59](https://github.co
 
 GitHub offers its repositories as Git and SVN, so we can compare the same series of revisions as appear via git2provConverter.js, git2prov, and [[svn2prov]].
 
-## What is next
+### What is next
 
 * **git2prov**
 * [[svn2prov]]

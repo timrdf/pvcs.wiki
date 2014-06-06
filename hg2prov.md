@@ -2,8 +2,6 @@
 * [[svn2prov]]
 * **hg2prov**
 
-https://github.com/timrdf/pvcs/issues/1
-
 ### Implementation
 
 Related:

@@ -27,3 +27,9 @@ saxon.sh svn2prov.xsl xml ttl -v \
    cr-source-id=github-com-timrdf cr-dataset-id=prizms cr-version-id=svn \
    -in svn.xml > svn.xml.ttl
 ```
+
+### What is next
+
+* [[git2prov]]
+* **svn2prov**
+* [[hg2prov]]

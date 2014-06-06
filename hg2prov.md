@@ -86,3 +86,8 @@ The local clone of https://dvcs.w3.org/hg/prov can be found from [hg paths defau
 .
 ```
 
+### What is next
+
+* [[git2prov]]
+* [[svn2prov]]
+* **hg2prov**

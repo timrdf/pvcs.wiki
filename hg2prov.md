@@ -107,7 +107,7 @@ where {
 }
 ```
 
-Then, we load each dump into http://provenanceweb.org/sparql with e.g.:
+Then, we load each dump into http://provenanceweb.org/sparql with [pvload.sh](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Script:-pvload.sh), e.g.:
 
 ```
 pvload.sh https://dvcs.w3.org/hg/prov/raw-file/3a2127f3da8b/ontology/ProvenanceOntology.owl --separate-provenance

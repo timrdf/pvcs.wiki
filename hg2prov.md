@@ -113,7 +113,7 @@ Then, we load each dump into http://provenanceweb.org/sparql with [pvload.sh](ht
 pvload.sh https://dvcs.w3.org/hg/prov/raw-file/3a2127f3da8b/ontology/ProvenanceOntology.owl --separate-provenance
 ```
 
-Knowing that we pvloaded [version 3a2127f3da8b](https://dvcs.w3.org/hg/prov/raw-file/3a2127f3da8b/ontology/ProvenanceOntology.owl) into http://provenanceweb.org/sparql, we can find it:
+Knowing that we pvloaded [version 3a2127f3da8b](https://dvcs.w3.org/hg/prov/raw-file/3a2127f3da8b/ontology/ProvenanceOntology.owl) into http://provenanceweb.org/sparql, we can find which graph name it ended in:
 
 ```
 prefix owl:  <http://www.w3.org/2002/07/owl#>

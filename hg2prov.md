@@ -91,7 +91,7 @@ For the full modeling, see [hg2prov.sh](https://github.com/timrdf/pvcs/blob/mast
 
 #### When did prov:invalidatedAtTime arrive in PROV-WG's ProvenanceOntology.owl?
 
-First, we load the full hg2prov of https://dvcs.w3.org/hg/prov into http://provenanceweb.org/sparql and query for the dumps of all versions of [ProvenanceOntology.owl](<https://dvcs.w3.org/hg/prov/file/tip/ontology/ProvenanceOntology.owl):
+First, we load the full hg2prov of https://dvcs.w3.org/hg/prov into http://provenanceweb.org/sparql and query for the dumps of all versions of [ProvenanceOntology.owl](<https://dvcs.w3.org/hg/prov/file/tip/ontology/ProvenanceOntology.owl) and the times they were committed:
 
 ```
 prefix prv:  <http://purl.org/net/provenance/ns#>
@@ -100,9 +100,13 @@ prefix prov: <http://www.w3.org/ns/prov#>
 prefix nfo:  <http://www.semanticdesktop.org/ontologies/nfo/#>
 prefix owl:  <http://www.w3.org/2002/07/owl#>
 
-select distinct ?hg_file
+select distinct ?time ?hg_file
 where {
   graph <http://example.org/TEMP/provenanceweb.org/source/w3-org-2011-prov/dataset/mercurial-repository> {
+    ?commit a prov:Activity;
+      prov:endedAtTime ?time;
+      prov:generated ?revision
+    .
     ?revision
       a prv:Immutable, nif:String, prov:Entity;
       prv:serializedBy ?hg_file;
@@ -113,6 +117,7 @@ where {
     .
   }
 }
+order by ?time
 ```
 
 Then, we load each dump into http://provenanceweb.org/sparql with [pvload.sh](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Script:-pvload.sh), e.g.:

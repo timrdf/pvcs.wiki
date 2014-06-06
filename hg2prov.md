@@ -139,7 +139,7 @@ where {
 }   
 ```
 
-Finally, after all of the dumps are loaded into http://provenanceweb.org/sparql, we can query across the PROV-O recorded by both hg2prov and pvload to find all versions that define prov:invalidatedAtTime, sorted by the date they were committed into mercurial:
+Finally, after all of the dumps are loaded into http://provenanceweb.org/sparql, we can query across the PROV-O recorded by both hg2prov and pvload to find all versions of [ProvenanceOntology.owl](<https://dvcs.w3.org/hg/prov/file/tip/ontology/ProvenanceOntology.owl) that define prov:invalidatedAtTime, sorted by the date the version was committed into mercurial:
 
 ```
 where {

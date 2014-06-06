@@ -91,7 +91,8 @@ For the full modeling, see [hg2prov.sh](https://github.com/timrdf/pvcs/blob/mast
 
 #### When did prov:invalidatedAtTime arrive in PROV-WG's ProvenanceOntology.owl?
 
-Find all dumps to load into named graphs:
+First, we load the full hg2prov into http://provenanceweb.org/sparql and query for dump of each version of ProvenanceOntology.owl:
+
 ```
 select distinct ?dump
 where {

@@ -94,16 +94,24 @@ For the full modeling, see [hg2prov.sh](https://github.com/timrdf/pvcs/blob/mast
 First, we load the full hg2prov of https://dvcs.w3.org/hg/prov into http://provenanceweb.org/sparql and query for the dumps of all versions of [ProvenanceOntology.owl](<https://dvcs.w3.org/hg/prov/file/tip/ontology/ProvenanceOntology.owl):
 
 ```
+prefix prv:  <http://purl.org/net/provenance/ns#>
+prefix nif:  <http://persistence.uni-leipzig.org/nlp2rdf/ontologies/nif-core#>
+prefix prov: <http://www.w3.org/ns/prov#>
+prefix nfo:  <http://www.semanticdesktop.org/ontologies/nfo/#>
+prefix owl:  <http://www.w3.org/2002/07/owl#>
+
 select distinct ?dump
 where {
-  ?revision
-     a prv:Immutable, nif:String, prov:Entity;
-     prv:serializedBy ?dump;
-     prov:specializationOf [
-       a nfo:FileDataObject, prov:Entity;
-       prov:alternateOf <https://dvcs.w3.org/hg/prov/file/tip/ontology/ProvenanceOntology.owl>;
-     ]
-  .
+  graph <http://example.org/TEMP/provenanceweb.org/source/w3-org-2011-prov/dataset/mercurial-repository> {
+    ?revision
+      a prv:Immutable, nif:String, prov:Entity;
+      prv:serializedBy ?dump;
+      prov:specializationOf [
+        a nfo:FileDataObject, prov:Entity;
+        prov:alternateOf <https://dvcs.w3.org/hg/prov/file/tip/ontology/ProvenanceOntology.owl>;
+      ]
+    .
+  }
 }
 ```
 

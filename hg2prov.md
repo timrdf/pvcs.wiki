@@ -100,6 +100,31 @@ where {
 }
 ```
 
+Knowing that we pvloaded , we can find it:
+
+```
+prefix owl:  <http://www.w3.org/2002/07/owl#>
+prefix prov: <http://www.w3.org/ns/prov#>
+prefix cogs: <http://vocab.deri.ie/cogs#>
+prefix sd:   <http://www.w3.org/ns/sparql-service-description#>
+prefix nfo:  <http://www.semanticdesktop.org/ontologies/nfo/#>
+
+select distinct ?hg_file
+where {
+  [] a cogs:Loading, prov:Activity;
+     prov:used ?hg_file,
+               [ a nfo:FileDataObject; prov:wasQuotedFrom ?hg_file ],
+               ?abstractNG;
+     prov:generated ?snapshotNG
+  .
+  graph ?hg_file { 
+     prov:invalidatedAtTime a owl:DatatypeProperty
+  }
+  ?abstractNG a sd:NamedGraph; sd:name ?hg_file .
+  ?snapshotNG a sd:NamedGraph; prov:specializationOf ?abstract .
+}   
+```
+
 Then, after all of the dumps are loaded:
 
 ```

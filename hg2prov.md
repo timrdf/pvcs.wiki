@@ -91,6 +91,7 @@ For the full modeling, see [hg2prov.sh](https://github.com/timrdf/pvcs/blob/mast
 
 #### When did prov:invalidatedAtTime arrive in PROV-WG's ProvenanceOntology.owl?
 
+##### Step 1) hg2prov https://dvcs.w3.org/hg/prov 
 First, we load the full hg2prov of https://dvcs.w3.org/hg/prov into http://provenanceweb.org/sparql and query for the dumps of all versions of [ProvenanceOntology.owl](<https://dvcs.w3.org/hg/prov/file/tip/ontology/ProvenanceOntology.owl) and the times they were committed:
 
 ```
@@ -119,6 +120,8 @@ where {
 }
 order by ?time
 ```
+
+##### Step 2) pvload each version into http://provenanceweb.org/sparql
 
 Then, we load each dump into http://provenanceweb.org/sparql with [pvload.sh](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Script:-pvload.sh), e.g.:
 
@@ -151,6 +154,8 @@ where {
   }
 }   
 ```
+
+##### Step 3) Query!
 
 Finally, after all of the dumps are loaded into http://provenanceweb.org/sparql, we can query across the PROV-O recorded by both hg2prov and pvload to find all versions of [ProvenanceOntology.owl](<https://dvcs.w3.org/hg/prov/file/tip/ontology/ProvenanceOntology.owl) that define prov:invalidatedAtTime, sorted by the mercurial commit date. We can do this by literally combining the where clauses of the previous two queries (since we used `?hg_file` in both).
 
@@ -193,6 +198,7 @@ where {
 }
 order by ?time
 ```
+
 ### What is next
 
 * [[git2prov]]

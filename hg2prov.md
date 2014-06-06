@@ -199,7 +199,7 @@ where {
 order by ?time
 ```
 
-##### 4) Query!, with Longer timeline
+##### 4) Query!, with longer timeline
 
 If we make the portion about prov:invalidatedAtTime being defined `optional`, we can see how many commits the ontology went through before the property was defined.
 

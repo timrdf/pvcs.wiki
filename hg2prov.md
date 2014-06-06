@@ -87,13 +87,14 @@ The local clone of https://dvcs.w3.org/hg/prov can be found from [hg paths defau
 
 Find all dumps to load into named graphs:
 ```
-select ?dump
+select distinct ?dump
 where {
   ?versioned # e.g. <http://provenanceweb.org/source/w3-org-2011-prov/dataset/mercurial-repository/revision/6355/ontology/ProvenanceOntology.owl>
      a prv:Immutable, nif:String, prov:Entity;
      prv:serializedBy ?dump;
      prov:specializationOf <http://provenanceweb.org/source/w3-org-2011-prov/dataset/mercurial-repository/ontology/ProvenanceOntology.owl>;
   .
+}
 ```
 
 Then, after all of the dumps are loaded:

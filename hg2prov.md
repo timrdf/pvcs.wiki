@@ -89,7 +89,8 @@ Find all dumps to load into named graphs:
 ```
 select distinct ?dump
 where {
-  ?versioned # e.g. <http://provenanceweb.org/source/w3-org-2011-prov/dataset/mercurial-repository/revision/6355/ontology/ProvenanceOntology.owl>
+  # e.g. <http://provenanceweb.org/source/w3-org-2011-prov/dataset/mercurial-repository/revision/6355/ontology/ProvenanceOntology.owl>
+  ?versioned
      a prv:Immutable, nif:String, prov:Entity;
      prv:serializedBy ?dump;
      prov:specializationOf <http://provenanceweb.org/source/w3-org-2011-prov/dataset/mercurial-repository/ontology/ProvenanceOntology.owl>;

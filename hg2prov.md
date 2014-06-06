@@ -152,25 +152,46 @@ where {
 }   
 ```
 
-Finally, after all of the dumps are loaded into http://provenanceweb.org/sparql, we can query across the PROV-O recorded by both hg2prov and pvload to find all versions of [ProvenanceOntology.owl](<https://dvcs.w3.org/hg/prov/file/tip/ontology/ProvenanceOntology.owl) that define prov:invalidatedAtTime, sorted by the mercurial commit date.
+Finally, after all of the dumps are loaded into http://provenanceweb.org/sparql, we can query across the PROV-O recorded by both hg2prov and pvload to find all versions of [ProvenanceOntology.owl](<https://dvcs.w3.org/hg/prov/file/tip/ontology/ProvenanceOntology.owl) that define prov:invalidatedAtTime, sorted by the mercurial commit date. We can do this by literally combining the where clauses of the previous two queries (since we used `?hg_file` in both).
 
 ```
+prefix owl:  <http://www.w3.org/2002/07/owl#>
+prefix nfo:  <http://www.semanticdesktop.org/ontologies/nfo/#>
+prefix prov: <http://www.w3.org/ns/prov#>
+prefix prv:  <http://purl.org/net/provenance/ns#>
+prefix nif:  <http://persistence.uni-leipzig.org/nlp2rdf/ontologies/nif-core#>
+prefix cogs: <http://vocab.deri.ie/cogs#>
+
+select distinct ?time ?hg_file
 where {
-  ?commit
-     #pvcs:Commit;
-     a prov:Activity;
-     prov:endedAtTime ?end;
-     prov:generated ?revision;
+  graph <http://example.org/TEMP/provenanceweb.org/source/w3-org-2011-prov/dataset/mercurial-repository> {
+    ?commit a prov:Activity;
+      prov:endedAtTime ?time;
+      prov:generated ?revision
+    .
+    ?revision
+      a prv:Immutable, nif:String, prov:Entity;
+      prv:serializedBy ?hg_file;
+      prov:specializationOf [
+        a nfo:FileDataObject, prov:Entity;
+        prov:alternateOf <https://dvcs.w3.org/hg/prov/file/tip/ontology/ProvenanceOntology.owl>;
+      ]
+    .
+  }
+  [] a cogs:Loading, prov:Activity;
+     prov:used ?hg_file,
+               [ a nfo:FileDataObject; prov:wasQuotedFrom ?hg_file ],
+               ?abstractNG;
+     prov:generated ?snapshotNG
   .
-  ?revision
-     a prv:Immutable, nif:String, prov:Entity;
-     prv:serializedBy ?dump;
-     prov:specializationOf [
-       a nfo:FileDataObject, prov:Entity;
-       prov:alternateOf <https://dvcs.w3.org/hg/prov/file/tip/ontology/ProvenanceOntology.owl>;
-     ]
-  .
-  TODO: the portion about the loaded named graph.
+  ?abstractNG a sd:NamedGraph; sd:name ?hg_file .
+  ?snapshotNG a sd:NamedGraph; prov:specializationOf ?abstract .
+
+  graph ?hg_file { 
+     prov:invalidatedAtTime a owl:DatatypeProperty
+  }
+}
+order by ?time
 ```
 ### What is next
 

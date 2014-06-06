@@ -139,7 +139,7 @@ where {
 }   
 ```
 
-Then, after all of the dumps are loaded:
+Finally, after all of the dumps are loaded into http://provenanceweb.org/sparql, we can query across the hg2prov and pvload PROV-O to find all versions that define prov:invalidatedAtTime sorted by the date they were committed into mercurial:
 
 ```
 where {

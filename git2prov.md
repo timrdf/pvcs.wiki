@@ -60,6 +60,8 @@ The constant `,&` in the format string is used to [merge the two lines](https://
 
 `[--] <path>...` Show only commits that are enough to explain how the files that match the specified paths came to be. See "History Simplification" below for details and other simplification modes. Paths may need to be prefixed with `--` to separate them from options or the revision range, when confusion arises.
 
+Illustration of its modeling in `provenanceweb/github/provenanceweb/data/source/github-com-provbench/meta/version/git/manual/git2prov.ttl.graffle`
+
 #### git2prov.sh
 
 I wrote [some early thoughts](https://github.com/timrdf/DataFAQs/wiki/FAqT-Services#git2prov) on trying to use git2prov's modeling, how it could be improved.

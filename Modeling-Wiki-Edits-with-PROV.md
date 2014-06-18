@@ -1,1 +1,13 @@
+### What is first
+
+* The modeling used here will follow the patterns established for [[Modeling VCS with PROV]].
+
+### Related Work
+
 [commandline.Wiki2prov](https://github.com/matthewgamble/wikipedia-provenance/blob/master/src/commandline/Wiki2prov.java#L131) -> ?? -> [ReadXML.queryRDFByArticle](https://github.com/matthewgamble/wikipedia-provenance/blob/master/src/testInte/ReadXML.java#L82) -> [ReadPageXML.startWithPage]() -> [ReadPageXML.readXML](https://github.com/matthewgamble/wikipedia-provenance/blob/master/src/testInte/ReadPageXML.java#L76) -> [CreateProv.getData](https://github.com/matthewgamble/wikipedia-provenance/blob/master/src/testInte/CreateProv.java#L136)
+
+### Let's get to it
+
+
+### What is next
+

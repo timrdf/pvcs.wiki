@@ -9,7 +9,7 @@ Matthew Gamble extended Paolo Missier's wiki2prov to export PROV-O. His code tra
 
 ### Let's get to it
 
-https://github.com/timrdf/wikipedia simulates the first five edits to http://en.wikipedia.org/wiki/Siena_College
+https://github.com/timrdf/wikipedia simulates the first five edits to http://en.wikipedia.org/wiki/Siena_College, which begins at [revision 1189733](http://en.wikipedia.org/w/index.php?title=Siena_College&direction=prev&oldid=1189733).
 
 ### What is next
 

@@ -96,3 +96,6 @@ pvcs:Committer a prov:Role .
 * [[svn2prov]]
 * [[hg2prov]]
 
+### What is next
+
+* [[Modeling Wiki Edits with PROV]] can use the same modeling patterns used by each of the version control systems.

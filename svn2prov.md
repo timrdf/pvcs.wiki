@@ -10,7 +10,7 @@ As of June 2014, [svn2prov.xsl](https://github.com/timrdf/pvcs/blob/master/src/x
 
 ### Usage
 
-[svn2prov.xsl](https://github.com/timrdf/pvcs/blob/master/src/xsl/svn2prov.xsl) accepts an optional parameter "svn" (`<xsl:param name="svn" select="''"/>`), which is the web URL base for the repository and the root of the files mentioned in the log.
+[svn2prov.xsl](https://github.com/timrdf/pvcs/blob/master/src/xsl/svn2prov.xsl) accepts an optional parameter "svn" (`<xsl:param name="svn" select="''"/>`), which is the web URL base for the repository and the root of the files mentioned in the log. [svn2prov.sh](https://github.com/timrdf/pvcs/blob/master/bin/svn2prov.sh#L22) attempts to determine the repository root and provides it to svn2prov.xsl if it is available.
 
 For example, `svn=https://scm.opendap.org/svn` for [what we did for OPeNDAP](https://github.com/tetherless-world/opendap/wiki/OPeNDAP-Provenance#analyzing-the-svn-repository).
 

@@ -4,7 +4,9 @@
 
 ### Related Work
 
-Matthew Gamble extended Paolo Missier's wiki2prov to export PROV-O. His code trace to get there from the command line: 
+* https://github.com/provbench/Wikipedia-PROV
+* Several related [repositories by Paolo Missier](https://github.com/PaoloMissier?tab=repositories)
+* Matthew Gamble extended Paolo Missier's wiki2prov to export PROV-O. His code trace to get there from the command line: 
 [commandline.Wiki2prov](https://github.com/matthewgamble/wikipedia-provenance/blob/master/src/commandline/Wiki2prov.java#L131) -> [ReadXML.queryRDFByArticle](https://github.com/matthewgamble/wikipedia-provenance/blob/master/src/testInte/ReadXML.java#L82) -> [ReadPageXML.startWithPage]() -> [ReadPageXML.readXML](https://github.com/matthewgamble/wikipedia-provenance/blob/master/src/testInte/ReadPageXML.java#L76) -> [CreateProv.getData](https://github.com/matthewgamble/wikipedia-provenance/blob/master/src/testInte/CreateProv.java#L136)
 
 ### Let's get to it

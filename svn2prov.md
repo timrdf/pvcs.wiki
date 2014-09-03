@@ -33,7 +33,7 @@ saxon.sh svn2prov.xsl xml ttl -v \
 
 ```
 svn=https://scm.opendap.org/svn
-saxon.sh ../../src/svn2prov.xsl xml ttl -w -od manual -v svn=$svn `cr-sdv.sh --attribute-value` -in source/my-svn-log.xml
+saxon.sh svn2prov.xsl xml ttl -w -od manual -v svn=$svn `cr-sdv.sh --attribute-value` -in source/my-svn-log.xml
 ```
 
 ### What is next

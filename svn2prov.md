@@ -35,9 +35,3 @@ saxon.sh svn2prov.xsl xml ttl -v \
 svn=https://scm.opendap.org/svn
 saxon.sh svn2prov.xsl xml ttl -w -od manual -v svn=$svn `cr-sdv.sh --attribute-value` -in source/my-svn-log.xml
 ```
-
-### What is next
-
-* [[git2prov]]
-* **svn2prov**
-* [[hg2prov]]

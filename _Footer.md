@@ -1,5 +1,5 @@
 ### What is next
 
-* **git2prov**
+* [[git2prov]]
 * [[svn2prov]]
 * [[hg2prov]]

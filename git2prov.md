@@ -84,9 +84,3 @@ GitHub offers its repositories as Git and SVN, so we can compare the same series
     * Prizms nodes use a convention for files by hash. It is *something* like `http://localhost/id/file/99495fd61d17ba400b2eb0dd1054cadc`
     * DSNameFactory uses MD5 of the file contents and the MD5 of the file path, e.g. `http://localhost/id/file/87ab47b0c76dc099ef9a89fda9c599e2/at/9ba649aeabb1953e3b2ee0647f36b84e`
     * [PRONOM](https://github.com/timrdf/prizms/wiki/PRONOM)'s eparams choose a file URI convention, too. 
-
-### What is next
-
-* **git2prov**
-* [[svn2prov]]
-* [[hg2prov]]

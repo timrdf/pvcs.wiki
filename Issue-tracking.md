@@ -6,7 +6,7 @@ JIRA
 
 PROV-WG:
 * W3C PROV-WG: 
-    * IRC, e.g. (https://www.w3.org/2011/prov/wiki/Meetings:Telecon2013.02.07)
+    * IRC, e.g. [2013.02.07 telecon](https://www.w3.org/2011/prov/wiki/Meetings:Telecon2013.02.07)
     * [Mailing lists as SIOC](https://github.com/timrdf/prov-wg/wiki/public-prov-wg-mailing-list), 
     * [Issue tracking](https://www.w3.org/wiki/TrackingIssues), 
     * Version-controlled source code: [[hg2prov]] of [prov-wg mercurial](https://dvcs.w3.org/hg/prov), 

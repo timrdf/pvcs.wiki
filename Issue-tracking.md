@@ -1,9 +1,8 @@
 * [Apache Bloodhound](https://issues.apache.org/bloodhound/)
 * [Bugzilla](https://www.bugzilla.org/)
-
-JIRA
-* [for Jena](https://issues.apache.org/jira/browse/jena)
-* [for Sesame](https://openrdf.atlassian.net/secure/Dashboard.jspa)
+* JIRA
+    * [for Jena](https://issues.apache.org/jira/browse/jena)
+    * [for Sesame](https://openrdf.atlassian.net/secure/Dashboard.jspa)
 
 PROV-WG:
 * W3C PROV-WG: 

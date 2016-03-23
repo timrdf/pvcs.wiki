@@ -6,7 +6,7 @@ JIRA
 
 PROV-WG:
 * W3C: 
-    * Version-controlled source code: [[hg2prov]] of [W3C's prov-wg mercurial for the PROV documents](https://dvcs.w3.org/hg/prov), 
+    * Version-controlled source code: [[hg2prov]] of [W3C's prov-wg mercurial](https://dvcs.w3.org/hg/prov), 
     * [Issue tracking](https://www.w3.org/wiki/TrackingIssues), 
     * [Mailing lists as SIOC](https://github.com/timrdf/prov-wg/wiki/public-prov-wg-mailing-list), 
     * Wiki: [mw2prov](https://github.com/timrdf/pvcs/wiki/mw2prov) of [wiki](https://www.w3.org/2001/sw/wiki/PROV)

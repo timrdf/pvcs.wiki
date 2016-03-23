@@ -1,5 +1,6 @@
 * [Apache Bloodhound](https://issues.apache.org/bloodhound/)
 * [Bugzilla](https://www.bugzilla.org/)
+    * [for W3C](https://www.w3.org/Bugs/)
 * JIRA
     * [for Jena](https://issues.apache.org/jira/browse/jena)
     * [for Sesame](https://openrdf.atlassian.net/secure/Dashboard.jspa)

@@ -20,5 +20,5 @@ PROV-WG:
     * (*done*) W3C's Mailing lists as SIOC (the same as before)
     * (**todo**) [GitHub issues](https://github.com/timrdf/prov-wg/issues), 
     * (*done*) Version-controlled source code: [[git2prov]] of [timrdf/prov-wg git](https://github.com/timrdf/prov-wg),
-    * (*done*) Wiki: [via git](https://github.com/timrdf/prov-wg.wiki.git) -- reuse [mw2prov](https://github.com/timrdf/pvcs/wiki/mw2prov)'s model and do the inverse of how it was created in the first place.
+    * (*done*) Wiki: [via git](https://github.com/timrdf/prov-wg.wiki.git) -- reuse [mw2prov](https://github.com/timrdf/pvcs/wiki/mw2prov)'s model and do the inverse of [how it was created in the first place](https://github.com/timrdf/pvcs/blob/master/src/xsl/mw2prov.xsl#L116).
 
